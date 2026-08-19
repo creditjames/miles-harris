@@ -1,0 +1,1434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miles A. Harris, Esq. — Criminal Defense &amp; Family Law | Fresno, CA</title>
+<meta name="description" content="The Law Office of Miles A. Harris, Esq. defends people across Fresno and the Central Valley. Fresno Bee Best of Central California winner. Criminal defense and family law. Call (980) 412-2701.">
+<link rel="icon" type="image/webp" href="cropped-logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:      #0C2233;
+    --navy-deep: #081826;
+    --navy-soft: #143650;
+    --steel:     #2E6E96;
+    --sky:       #4FA3D1;
+    --sky-soft:  #A8D2EA;
+    --gold:      #D4AF61;
+    --gold-deep: #B08F42;
+    --bg:        #F5F8FA;
+    --card:      #FFFFFF;
+    --ink:       #14212D;
+    --muted:     #5A6C7D;
+    --line:      #E2EAF0;
+    --grad:      linear-gradient(120deg, #2E6E96 0%, #4FA3D1 100%);
+    --grad-warm: linear-gradient(120deg, #B08F42 0%, #D4AF61 100%);
+    --shadow-sm: 0 2px 10px rgba(12, 34, 51, .07);
+    --shadow-md: 0 10px 34px rgba(12, 34, 51, .12);
+    --shadow-lg: 0 24px 60px rgba(8, 24, 38, .22);
+    --r: 18px;
+    --display: "Sora", "Segoe UI", sans-serif;
+    --body: "Manrope", -apple-system, "Segoe UI", sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--steel); }
+
+  :focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; border-radius: 6px; }
+
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+  /* ================= NAV ================= */
+  .nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(255,255,255,.85);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(226,234,240,.8);
+    transition: box-shadow .3s ease;
+  }
+  .nav.scrolled { box-shadow: var(--shadow-sm); }
+  .nav-inner {
+    display: flex; align-items: center; gap: 20px;
+    max-width: 1180px; margin: 0 auto; padding: 10px 24px;
+  }
+  .nav-logo img { height: 54px; width: auto; }
+  .nav-links { display: flex; gap: 26px; margin-left: auto; list-style: none; }
+  .nav-links a {
+    color: var(--ink); text-decoration: none;
+    font-size: 14px; font-weight: 700; white-space: nowrap;
+    position: relative; padding: 4px 0;
+  }
+  .nav-links a::after {
+    content: ""; position: absolute; left: 0; bottom: -2px;
+    width: 0; height: 2.5px; border-radius: 2px;
+    background: var(--grad); transition: width .25s ease;
+  }
+  .nav-links a:hover::after { width: 100%; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+    text-decoration: none; font-weight: 800; font-family: var(--body);
+    border-radius: 999px; transition: transform .18s ease, box-shadow .18s ease, background .18s ease, color .18s ease;
+    cursor: pointer; border: none;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: translateY(0); }
+  .btn-grad {
+    background: var(--grad); color: #fff;
+    box-shadow: 0 6px 18px rgba(46,110,150,.35);
+  }
+  .btn-grad:hover { box-shadow: 0 10px 26px rgba(46,110,150,.45); }
+  .btn-gold {
+    background: var(--grad-warm); color: #241A05;
+    box-shadow: 0 6px 18px rgba(176,143,66,.35);
+  }
+  .btn-gold:hover { box-shadow: 0 10px 26px rgba(176,143,66,.45); }
+  .btn-ghost {
+    background: transparent; color: var(--ink);
+    border: 2px solid var(--line);
+  }
+  .btn-ghost:hover { border-color: var(--steel); color: var(--steel); }
+  .btn-light {
+    background: rgba(255,255,255,.12); color: #fff;
+    border: 1.5px solid rgba(255,255,255,.35);
+    backdrop-filter: blur(6px);
+  }
+  .btn-light:hover { background: rgba(255,255,255,.22); }
+  .nav .btn { font-size: 14px; padding: 11px 20px; }
+  .nav-pay {
+    display: inline-flex; align-items: center;
+    font-size: 14px; font-weight: 800; white-space: nowrap;
+    color: var(--ink); text-decoration: none;
+    border: 2px solid var(--line); border-radius: 999px;
+    padding: 9px 18px;
+    transition: border-color .18s ease, color .18s ease;
+  }
+  .nav-pay:hover { color: var(--steel); border-color: var(--steel); }
+  .pay-short { display: none; }
+
+  /* ================= HERO ================= */
+  .hero {
+    position: relative;
+    background: radial-gradient(1100px 620px at 78% -10%, #1D4A6B 0%, var(--navy) 46%, var(--navy-deep) 100%);
+    color: #fff;
+    overflow: hidden;
+  }
+  .hero::before, .hero::after {
+    content: ""; position: absolute; border-radius: 50%;
+    filter: blur(90px); opacity: .5; pointer-events: none;
+  }
+  .hero::before {
+    width: 560px; height: 560px; left: -160px; top: -120px;
+    background: radial-gradient(circle, rgba(79,163,209,.5), transparent 65%);
+    animation: drift 14s ease-in-out infinite alternate;
+  }
+  .hero::after {
+    width: 460px; height: 460px; right: -120px; bottom: -180px;
+    background: radial-gradient(circle, rgba(212,175,97,.32), transparent 65%);
+    animation: drift 18s ease-in-out infinite alternate-reverse;
+  }
+  @keyframes drift {
+    from { transform: translate(0, 0) scale(1); }
+    to   { transform: translate(50px, 34px) scale(1.12); }
+  }
+  .hero-inner {
+    position: relative; z-index: 2;
+    display: grid; grid-template-columns: 1.05fr .95fr;
+    grid-template-areas: "head visual" "rest visual";
+    gap: 0 56px; align-items: center;
+    max-width: 1180px; margin: 0 auto;
+    padding: 84px 24px 96px;
+  }
+  .hero-copy-head { grid-area: head; align-self: end; }
+  .hero-copy-rest { grid-area: rest; align-self: start; }
+  .hero-visual { grid-area: visual; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 9px;
+    background: rgba(212,175,97,.14);
+    border: 1px solid rgba(212,175,97,.45);
+    color: #F0DCAE; font-size: 13px; font-weight: 700;
+    padding: 8px 16px; border-radius: 999px;
+    margin-bottom: 24px;
+  }
+  .chip svg { flex-shrink: 0; }
+  .hero h1 {
+    font-family: var(--display); font-weight: 800;
+    font-size: clamp(36px, 4.8vw, 60px);
+    line-height: 1.07; letter-spacing: -.02em;
+    margin-bottom: 20px; text-wrap: balance;
+  }
+  .hero h1 .hl {
+    background: linear-gradient(120deg, #7FC3E8, #4FA3D1);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero-sub {
+    font-size: 17.5px; color: #B9CCDB; max-width: 50ch;
+    margin-bottom: 34px; font-weight: 500;
+  }
+  .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 34px; }
+  .hero-cta .btn { font-size: 16px; padding: 16px 30px; }
+  .trust-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .trust-stars { color: var(--gold); font-size: 17px; letter-spacing: 2px; }
+  .trust-row p { font-size: 14px; color: #B9CCDB; font-weight: 600; }
+  .trust-row strong { color: #fff; }
+
+  .hero-visual { position: relative; }
+  .hero-card {
+    border-radius: 26px; overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(255,255,255,.14);
+    transform: rotate(1.2deg);
+  }
+  .hero-card img { width: 100%; height: 560px; object-fit: cover; object-position: 60% 15%; }
+  .float-card {
+    position: absolute; background: rgba(255,255,255,.96);
+    border-radius: 16px; box-shadow: var(--shadow-md);
+    padding: 14px 18px; color: var(--ink);
+    display: flex; align-items: center; gap: 12px;
+    animation: floaty 5.5s ease-in-out infinite;
+  }
+  .float-card .ic {
+    width: 40px; height: 40px; border-radius: 12px; flex-shrink: 0;
+    display: grid; place-items: center; color: #fff;
+  }
+  .float-card h5 { font-family: var(--display); font-size: 14px; line-height: 1.25; }
+  .float-card small { font-size: 12px; color: var(--muted); font-weight: 600; display: block; }
+  .fc-award { left: -34px; top: 44px; animation-delay: .8s; }
+  .fc-award .ic { background: var(--grad-warm); }
+  .fc-stars { right: -20px; bottom: 54px; }
+  .fc-stars .ic { background: var(--grad); }
+  .fc-stars .s { color: var(--gold-deep); letter-spacing: 1.5px; font-size: 13px; }
+  @keyframes floaty {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-9px); }
+  }
+
+  /* ================= AWARD MARQUEE ================= */
+  .awards-band { background: #fff; border-bottom: 1px solid var(--line); padding: 26px 0; overflow: hidden; }
+  .marquee { display: flex; gap: 64px; width: max-content; animation: scroll 34s linear infinite; }
+  .awards-band:hover .marquee { animation-play-state: paused; }
+  @keyframes scroll { to { transform: translateX(-50%); } }
+  .marquee-set { display: flex; align-items: center; gap: 64px; padding-right: 64px; }
+  .award-item { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+  .award-item img { height: 62px; width: auto; }
+  .award-item .t { font-family: var(--display); font-weight: 700; font-size: 14px; color: var(--navy); line-height: 1.3; }
+  .award-item .t small { display: block; font-family: var(--body); font-weight: 600; font-size: 11.5px; color: var(--muted); }
+
+  /* ================= SECTIONS SHARED ================= */
+  .section { padding: 96px 0; }
+  .kicker {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 13px; font-weight: 800; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--steel);
+    margin-bottom: 14px;
+  }
+  .kicker::before { content: ""; width: 26px; height: 3px; border-radius: 2px; background: var(--grad); }
+  .section h2 {
+    font-family: var(--display); font-weight: 800;
+    font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12;
+    letter-spacing: -.015em; color: var(--navy);
+    margin-bottom: 16px; text-wrap: balance;
+  }
+  .lede { font-size: 17px; color: var(--muted); max-width: 62ch; margin-bottom: 48px; font-weight: 500; }
+
+  /* ================= STATS ================= */
+  .stats { background: var(--navy); color: #fff; padding: 64px 0; position: relative; overflow: hidden; }
+  .stats::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(700px 300px at 20% 0%, rgba(79,163,209,.18), transparent 70%);
+  }
+  .stats-grid {
+    position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px;
+    max-width: 1180px; margin: 0 auto; padding: 0 24px;
+  }
+  .stat { text-align: center; }
+  .stat .num {
+    font-family: var(--display); font-weight: 800;
+    font-size: clamp(34px, 4vw, 52px); line-height: 1.1;
+    background: linear-gradient(120deg, #9ED2EE, #4FA3D1);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .stat .num.gold { background: var(--grad-warm); -webkit-background-clip: text; background-clip: text; }
+  .stat .lbl { font-size: 14px; color: #B9CCDB; font-weight: 600; margin-top: 6px; }
+
+  /* ================= PRACTICE AREAS ================= */
+  .pa-tabs { display: flex; gap: 10px; margin-bottom: 34px; flex-wrap: wrap; }
+  .pa-tab {
+    font-family: var(--body); font-weight: 800; font-size: 14.5px;
+    padding: 12px 24px; border-radius: 999px; cursor: pointer;
+    border: 2px solid var(--line); background: #fff; color: var(--muted);
+    transition: all .2s ease;
+  }
+  .pa-tab:hover { border-color: var(--steel); color: var(--steel); }
+  .pa-tab.active { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .pa-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .pa-card {
+    background: var(--card); border-radius: var(--r);
+    padding: 30px 28px; border: 1px solid var(--line);
+    box-shadow: var(--shadow-sm);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .pa-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: rgba(79,163,209,.5); }
+  .pa-icon {
+    width: 52px; height: 52px; border-radius: 14px;
+    display: grid; place-items: center; color: #fff;
+    background: var(--grad); box-shadow: 0 6px 14px rgba(46,110,150,.3);
+    transition: transform .25s ease;
+  }
+  .pa-card:hover .pa-icon { transform: scale(1.1) rotate(-5deg); }
+  .pa-card.fam .pa-icon { background: var(--grad-warm); box-shadow: 0 6px 14px rgba(176,143,66,.3); color: #241A05; }
+  .pa-card h3 { font-family: var(--display); font-weight: 700; font-size: 19px; color: var(--navy); }
+  .pa-card p { font-size: 14.5px; color: var(--muted); font-weight: 500; }
+  .pa-panel { display: none; }
+  .pa-panel.active { display: block; }
+
+  /* ================= WHY (photo band + glass cards) ================= */
+  .why {
+    position: relative;
+    background:
+      linear-gradient(115deg, rgba(8,24,38,.94) 0%, rgba(12,34,51,.86) 55%, rgba(20,54,80,.82) 100%),
+      url("481062142_569937446060801_529467154989055223_n.jpg") center 24% / cover no-repeat;
+  }
+  .why .kicker { color: #9ED2EE; }
+  .why h2 { color: #fff; }
+  .why .lede { color: #B9CCDB; }
+  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .why-card {
+    border-radius: var(--r); padding: 34px 30px;
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.16);
+    backdrop-filter: blur(8px);
+    transition: transform .25s ease, background .25s ease, border-color .25s ease;
+  }
+  .why-card:hover { transform: translateY(-6px); background: rgba(255,255,255,.13); border-color: rgba(158,210,238,.55); }
+  .why-card .ic {
+    width: 54px; height: 54px; border-radius: 999px;
+    display: grid; place-items: center; margin-bottom: 18px;
+    background: var(--grad); color: #fff;
+    box-shadow: 0 8px 20px rgba(46,110,150,.45);
+    transition: transform .25s ease;
+  }
+  .why-card:hover .ic { transform: scale(1.1) rotate(-5deg); }
+  .why-card h3 { font-family: var(--display); font-size: 20px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+  .why-card p { font-size: 15px; color: #C4D5E2; font-weight: 500; }
+
+  /* ================= TOOLS BAND (dot pattern) ================= */
+  .tools-band {
+    position: relative; background: #fff;
+    border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .tools-band::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image: radial-gradient(rgba(46,110,150,.11) 1.5px, transparent 1.5px);
+    background-size: 26px 26px;
+    -webkit-mask-image: linear-gradient(180deg, transparent, #000 18%, #000 82%, transparent);
+    mask-image: linear-gradient(180deg, transparent, #000 18%, #000 82%, transparent);
+  }
+  .tools-band .wrap { position: relative; z-index: 1; }
+
+  /* ================= SECTION DECOR ================= */
+  #practice { position: relative; overflow: hidden; }
+  #practice::before, #practice::after {
+    content: ""; position: absolute; border-radius: 50%;
+    filter: blur(90px); pointer-events: none;
+  }
+  #practice::before {
+    width: 520px; height: 520px; right: -180px; top: -120px; opacity: .55;
+    background: radial-gradient(circle, rgba(79,163,209,.28), transparent 65%);
+    animation: drift 16s ease-in-out infinite alternate;
+  }
+  #practice::after {
+    width: 440px; height: 440px; left: -150px; bottom: -160px; opacity: .5;
+    background: radial-gradient(circle, rgba(212,175,97,.22), transparent 65%);
+    animation: drift 20s ease-in-out infinite alternate-reverse;
+  }
+  #practice .wrap { position: relative; z-index: 1; }
+
+  #about { position: relative; overflow: hidden; }
+  #about::after {
+    content: ""; position: absolute; right: -80px; top: 30px;
+    width: 520px; height: 520px; opacity: .05; pointer-events: none;
+    background: url("cropped-logo.webp") center / contain no-repeat;
+  }
+  #about .wrap { position: relative; z-index: 1; }
+
+  #reviews { position: relative; overflow: hidden; }
+  #reviews::before {
+    content: "\201C"; position: absolute; left: -14px; top: -70px;
+    font-family: var(--display); font-weight: 800;
+    font-size: 400px; line-height: 1;
+    color: rgba(46,110,150,.08); pointer-events: none;
+  }
+  #reviews::after {
+    content: ""; position: absolute; border-radius: 50%;
+    width: 460px; height: 460px; right: -160px; bottom: -180px;
+    filter: blur(90px); opacity: .5; pointer-events: none;
+    background: radial-gradient(circle, rgba(212,175,97,.2), transparent 65%);
+    animation: drift 18s ease-in-out infinite alternate;
+  }
+  #reviews .wrap { position: relative; z-index: 1; }
+
+  /* ================= ABOUT ================= */
+  .about-grid { display: grid; grid-template-columns: .92fr 1.08fr; gap: 64px; align-items: center; }
+  .about-visual { position: relative; }
+  .about-visual > img {
+    border-radius: 26px; box-shadow: var(--shadow-lg);
+    width: 100%; height: 620px; object-fit: cover; object-position: 50% 12%;
+  }
+  .about-badge {
+    position: absolute; right: -22px; bottom: 36px;
+    background: #fff; border-radius: 18px; box-shadow: var(--shadow-md);
+    padding: 16px 20px; display: flex; align-items: center; gap: 14px;
+    max-width: 270px; animation: floaty 6s ease-in-out infinite;
+  }
+  .about-badge img { height: 62px; width: auto; }
+  .about-badge p { font-size: 12.5px; font-weight: 700; color: var(--navy); line-height: 1.35; }
+  .about-badge small { color: var(--muted); font-weight: 600; }
+  .about-copy p { color: var(--muted); font-size: 16px; font-weight: 500; margin-bottom: 16px; }
+  .about-copy p strong { color: var(--ink); }
+  .creds { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
+  .cred-pill {
+    display: flex; align-items: center; gap: 12px;
+    background: #fff; border: 1px solid var(--line); border-radius: 14px;
+    padding: 13px 16px; font-size: 13.5px; font-weight: 700; color: var(--navy);
+    box-shadow: var(--shadow-sm);
+    transition: transform .2s ease;
+  }
+  .cred-pill:hover { transform: translateY(-3px); }
+  .cred-pill .dot {
+    width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
+    display: grid; place-items: center; background: rgba(79,163,209,.14); color: var(--steel);
+  }
+  .cred-pill small { display: block; font-weight: 600; color: var(--muted); font-size: 11.5px; }
+
+  /* ================= TEAM ================= */
+  .team { background: var(--navy); color: #fff; position: relative; overflow: hidden; }
+  .team::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(800px 420px at 85% 10%, rgba(79,163,209,.14), transparent 70%);
+  }
+  .team .wrap { position: relative; }
+  .team h2 { color: #fff; }
+  .team .lede { color: #B9CCDB; }
+  .team-hero {
+    border-radius: 26px; overflow: hidden;
+    box-shadow: var(--shadow-lg); margin-bottom: 26px;
+    border: 1px solid rgba(255,255,255,.12);
+  }
+  .team-hero img { width: 100%; max-height: 540px; object-fit: cover; object-position: 50% 26%; }
+  .team-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; max-width: 880px; }
+  .team-card {
+    display: flex; gap: 20px; align-items: center;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: var(--r); padding: 20px 22px;
+    backdrop-filter: blur(6px);
+    transition: background .25s ease, transform .25s ease;
+  }
+  .team-card:hover { background: rgba(255,255,255,.11); transform: translateY(-4px); }
+  .team-card img {
+    width: 88px; height: 88px; border-radius: 999px;
+    object-fit: cover; object-position: 50% 12%;
+    border: 3px solid rgba(255,255,255,.25); flex-shrink: 0;
+  }
+  .team-card h4 { font-family: var(--display); font-size: 18px; font-weight: 700; }
+  .team-card .role { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--sky-soft); display: block; margin: 2px 0 6px; }
+  .team-card p { font-size: 13.5px; color: #B9CCDB; font-weight: 500; }
+
+  /* ================= REVIEWS ================= */
+  .reviews-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 44px; }
+  .g-badge {
+    display: inline-flex; align-items: center; gap: 12px;
+    background: #fff; border: 1px solid var(--line); border-radius: 999px;
+    box-shadow: var(--shadow-sm); padding: 12px 22px;
+  }
+  .g-badge .stars { color: var(--gold-deep); letter-spacing: 2px; font-size: 16px; }
+  .g-badge p { font-size: 13.5px; font-weight: 700; color: var(--navy); }
+  .g-badge small { font-weight: 600; color: var(--muted); display: block; font-size: 12px; }
+  .review-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .review-card {
+    background: var(--card); border-radius: var(--r);
+    border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+    padding: 26px 26px 22px;
+    display: flex; flex-direction: column; gap: 12px;
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .review-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+  .review-card .stars { color: var(--gold-deep); letter-spacing: 2.5px; font-size: 15px; }
+  .review-card blockquote { border: none; font-size: 15px; font-weight: 500; color: var(--ink); flex: 1; }
+  .review-foot { display: flex; align-items: center; gap: 12px; margin-top: 4px; }
+  .avatar {
+    width: 38px; height: 38px; border-radius: 999px; flex-shrink: 0;
+    display: grid; place-items: center;
+    font-weight: 800; font-size: 14px; color: #fff;
+    background: var(--grad);
+  }
+  .avatar.g2 { background: var(--grad-warm); color: #241A05; }
+  .avatar.g3 { background: linear-gradient(120deg, #143650, #2E6E96); }
+  .review-foot .who { font-size: 13.5px; font-weight: 800; color: var(--navy); line-height: 1.3; }
+  .review-foot .who small { display: block; font-weight: 600; color: var(--muted); font-size: 11.5px; }
+  .reviews-more { margin-top: 36px; font-size: 14.5px; color: var(--muted); font-weight: 600; }
+
+  /* ================= CLIENT TOOLS ================= */
+  .tools-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .tool-card {
+    position: relative; background: var(--card);
+    border-radius: var(--r); border: 1px solid var(--line);
+    box-shadow: var(--shadow-sm); padding: 34px 30px;
+    display: flex; flex-direction: column; gap: 12px;
+    overflow: hidden;
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .tool-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); }
+  .tool-card::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px;
+    background: var(--grad);
+  }
+  .tool-card.pay::before { background: var(--grad-warm); }
+  .tool-card .ic {
+    width: 52px; height: 52px; border-radius: 14px;
+    display: grid; place-items: center;
+    background: rgba(79,163,209,.13); color: var(--steel);
+    transition: transform .25s ease;
+  }
+  .tool-card:hover .ic { transform: scale(1.1); }
+  .tool-card.pay .ic { background: rgba(212,175,97,.16); color: var(--gold-deep); }
+  .tool-card h3 { font-family: var(--display); font-size: 20px; font-weight: 700; color: var(--navy); }
+  .tool-card p { font-size: 14.5px; color: var(--muted); font-weight: 500; flex: 1; }
+  .tool-card .btn { align-self: flex-start; font-size: 14.5px; padding: 13px 24px; }
+
+  /* ================= CONTACT ================= */
+  .contact { padding: 100px 0; }
+  .contact-panel {
+    position: relative; overflow: hidden;
+    background: radial-gradient(900px 500px at 80% -20%, #1D4A6B 0%, var(--navy) 55%, var(--navy-deep) 100%);
+    border-radius: 30px; color: #fff;
+    padding: 72px 64px; box-shadow: var(--shadow-lg);
+  }
+  .contact-panel::after {
+    content: ""; position: absolute; width: 420px; height: 420px; border-radius: 50%;
+    right: -120px; bottom: -200px; filter: blur(80px);
+    background: radial-gradient(circle, rgba(212,175,97,.3), transparent 65%);
+  }
+  .contact-grid { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; z-index: 1; }
+  .contact h2 { color: #fff; margin-bottom: 14px; }
+  .contact .lede { color: #B9CCDB; margin-bottom: 30px; }
+  .contact-phone {
+    font-family: var(--display); font-weight: 800;
+    font-size: clamp(30px, 3.6vw, 44px);
+    color: #fff; text-decoration: none; line-height: 1.25;
+    display: inline-block; margin-bottom: 8px;
+  }
+  .contact-phone:hover { color: var(--sky-soft); }
+  .contact-avail { font-size: 13.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--sky-soft); margin-bottom: 28px; }
+  .contact-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+  .contact-ctas .btn { font-size: 15px; padding: 15px 26px; }
+  .contact-info {
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 20px; padding: 30px 30px;
+    backdrop-filter: blur(6px);
+  }
+  .contact-info dt { font-size: 11.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--sky-soft); margin-top: 18px; }
+  .contact-info dt:first-child { margin-top: 0; }
+  .contact-info dd { font-size: 15px; color: #E4EEF5; font-weight: 500; }
+  .contact-info a { color: #E4EEF5; }
+
+  /* ================= FOOTER ================= */
+  .footer { background: var(--navy-deep); color: #7E95A8; font-size: 13px; padding: 34px 0; }
+  .footer-inner {
+    display: flex; flex-wrap: wrap; gap: 14px 40px; justify-content: space-between;
+    max-width: 1180px; margin: 0 auto; padding: 0 24px;
+  }
+  .footer p { max-width: 74ch; font-weight: 500; }
+  .footer .tag { font-family: var(--display); font-weight: 700; color: #A8BFD0; }
+
+  /* ================= COURTROOM FX ================= */
+  /* -- Big "CASE DISMISSED" stamp over the hero photo -- */
+  .fx-wrap {
+    position: absolute; inset: 0; z-index: 6;
+    display: grid; place-items: center;
+    pointer-events: none; overflow: visible;
+  }
+  .stamp-lockup {
+    position: relative;
+    display: grid; justify-items: center; gap: 12px;
+  }
+  .big-stamp {
+    font-family: var(--display); font-weight: 800;
+    font-size: clamp(22px, 2.6vw, 34px);
+    letter-spacing: .1em; text-transform: uppercase; white-space: nowrap;
+    color: #FF5F4E; border: 5px solid #FF5F4E; border-radius: 12px;
+    padding: 10px 26px;
+    box-shadow: inset 0 0 24px rgba(255,95,78,.28), 0 0 30px rgba(255,95,78,.25);
+    opacity: 0; transform: rotate(-8deg) scale(2.4);
+  }
+  .big-stamp.slam { animation: stampSlam .7s cubic-bezier(.2,1.2,.35,1) forwards; }
+  @keyframes stampSlam {
+    0%   { opacity: 0; transform: rotate(4deg) scale(2.4); }
+    55%  { opacity: 1; transform: rotate(-8deg) scale(.94); }
+    75%  { transform: rotate(-8deg) scale(1.05); }
+    100% { opacity: 1; transform: rotate(-8deg) scale(1); }
+  }
+  .stamp-tag {
+    font-weight: 800; font-size: 13.5px; letter-spacing: .05em;
+    text-transform: uppercase; text-align: center; color: #fff;
+    text-shadow: 0 2px 12px rgba(0,0,0,.65);
+    opacity: 0;
+  }
+  .stamp-tag.show { animation: tagIn .6s ease .45s forwards; }
+  @keyframes tagIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: none; }
+  }
+
+  .gavel-btn {
+    position: absolute; left: -26px; bottom: -20px; z-index: 7;
+    width: 64px; height: 64px; border-radius: 999px;
+    border: none; cursor: pointer;
+    background: var(--grad-warm); color: #241A05;
+    display: grid; place-items: center;
+    box-shadow: 0 10px 26px rgba(176,143,66,.55);
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .gavel-btn:hover { transform: scale(1.1); box-shadow: 0 14px 32px rgba(176,143,66,.65); }
+  .gavel-btn::before {
+    content: ""; position: absolute; inset: -6px; border-radius: 999px;
+    border: 2px solid rgba(212,175,97,.75);
+    animation: pulseRing 2.4s ease-out infinite;
+  }
+  @keyframes pulseRing {
+    0%   { transform: scale(.8); opacity: .9; }
+    70%  { transform: scale(1.4); opacity: 0; }
+    100% { transform: scale(1.4); opacity: 0; }
+  }
+  .gavel-btn svg { transform-origin: 70% 30%; }
+  .gavel-btn.swing svg { animation: gavelSwing .5s cubic-bezier(.3,1.6,.4,1); }
+  @keyframes gavelSwing {
+    0%   { transform: rotate(0); }
+    30%  { transform: rotate(-55deg); }
+    60%  { transform: rotate(16deg); }
+    100% { transform: rotate(0); }
+  }
+
+  .shockwave {
+    position: absolute; left: 50%; top: 50%;
+    width: 44px; height: 44px; margin: -22px 0 0 -22px;
+    border-radius: 50%; border: 3px solid rgba(255,255,255,.85);
+    pointer-events: none;
+    animation: shock .65s ease-out forwards;
+  }
+  @keyframes shock {
+    from { transform: scale(.4); opacity: .9; }
+    to   { transform: scale(14); opacity: 0; }
+  }
+  .spark {
+    position: absolute; left: 50%; top: 50%;
+    width: 9px; height: 9px; border-radius: 2px;
+    background: var(--gold); pointer-events: none;
+    animation: spark .85s cubic-bezier(.15,.7,.3,1) forwards;
+  }
+  @keyframes spark {
+    from { transform: translate(0,0) rotate(0); opacity: 1; }
+    to   { transform: translate(var(--dx), var(--dy)) rotate(320deg); opacity: 0; }
+  }
+  .hero-inner.shake { animation: heroShake .45s ease; }
+  @keyframes heroShake {
+    0%, 100% { transform: translate(0,0); }
+    20% { transform: translate(-6px, 2px); }
+    40% { transform: translate(5px, -2px); }
+    60% { transform: translate(-4px, 1px); }
+    80% { transform: translate(3px, -1px); }
+  }
+
+  /* -- Verdict ticker widget -- */
+  .verdict-ticker {
+    margin-top: 26px;
+    display: inline-flex; align-items: center; gap: 14px; flex-wrap: wrap;
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 14px; padding: 12px 18px;
+    backdrop-filter: blur(6px);
+  }
+  .vt-dot {
+    width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+    background: #5BE49B; box-shadow: 0 0 10px rgba(91,228,155,.8);
+    animation: vtBlink 1.8s ease-in-out infinite;
+  }
+  @keyframes vtBlink { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+  .vt-label {
+    font-size: 11px; font-weight: 800; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--sky-soft);
+  }
+  .vt-line { display: inline-flex; align-items: center; gap: 12px; }
+  .vt-case { font-weight: 700; font-size: 14.5px; color: #E4EEF5; }
+  .vt-case.swap { animation: vtFade .4s ease; }
+  @keyframes vtFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .vt-stamp {
+    display: inline-block;
+    font-family: var(--display); font-weight: 800; font-size: 12.5px;
+    letter-spacing: .08em; text-transform: uppercase;
+    color: #FF7A6B; border: 2.5px solid #FF7A6B; border-radius: 6px;
+    padding: 3px 10px; transform: rotate(-6deg);
+  }
+  .vt-stamp.slam { animation: miniSlam .45s cubic-bezier(.2,1.4,.4,1); }
+  @keyframes miniSlam {
+    0%   { opacity: 0; transform: rotate(2deg) scale(2); }
+    60%  { opacity: 1; transform: rotate(-6deg) scale(.92); }
+    100% { opacity: 1; transform: rotate(-6deg) scale(1); }
+  }
+
+  /* -- Rubber stamps on review cards -- */
+  .review-card { position: relative; }
+  .mini-stamp {
+    position: absolute; top: 20px; right: 20px;
+    font-family: var(--display); font-weight: 800; font-size: 12px;
+    letter-spacing: .1em; text-transform: uppercase; white-space: nowrap;
+    color: #E8564A; border: 2.5px solid #E8564A; border-radius: 6px;
+    padding: 3px 9px; pointer-events: none;
+    opacity: 0; transform: rotate(8deg) scale(2.2);
+  }
+  .review-card.in .mini-stamp { animation: stampIn .5s cubic-bezier(.2,1.4,.4,1) .55s forwards; }
+  @keyframes stampIn {
+    0%   { opacity: 0; transform: rotate(2deg) scale(2.2); }
+    60%  { opacity: 1; transform: rotate(8deg) scale(.9); }
+    100% { opacity: .92; transform: rotate(8deg) scale(1); }
+  }
+
+  /* -- Scales of justice, swaying in the Why section -- */
+  .why { overflow: hidden; }
+  .why .wrap { position: relative; z-index: 1; }
+  .scales-decor {
+    position: absolute; right: 3%; bottom: -14px; z-index: 0;
+    width: min(300px, 30vw); height: auto;
+    color: #9ED2EE; opacity: .15; pointer-events: none;
+    transform-origin: 50% 12%;
+    animation: sway 7s ease-in-out infinite alternate;
+  }
+  @keyframes sway { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+
+  /* -- Glint sweep on gold buttons -- */
+  .btn-gold { position: relative; overflow: hidden; }
+  .btn-gold::after {
+    content: ""; position: absolute; top: 0; left: -80%;
+    width: 45%; height: 100%;
+    background: linear-gradient(105deg, transparent, rgba(255,255,255,.5), transparent);
+    transform: skewX(-20deg); pointer-events: none;
+    animation: glint 4.5s ease-in-out infinite;
+  }
+  @keyframes glint {
+    0%, 55% { left: -80%; }
+    75%, 100% { left: 140%; }
+  }
+
+  /* -- Ringing wiggle on the nav call button -- */
+  .nav-call svg { animation: ringring 5s ease-in-out infinite; }
+  @keyframes ringring {
+    0%, 86%, 100% { transform: rotate(0); }
+    88% { transform: rotate(-16deg); }
+    90% { transform: rotate(13deg); }
+    92% { transform: rotate(-10deg); }
+    94% { transform: rotate(6deg); }
+    96% { transform: rotate(-3deg); }
+  }
+
+  /* -- Hero card 3D tilt -- */
+  .hero-card { transition: transform .25s ease; will-change: transform; }
+
+  /* ================= REVEAL ================= */
+  .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s cubic-bezier(.2,.65,.3,1), transform .7s cubic-bezier(.2,.65,.3,1); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+    .hero::before, .hero::after, .float-card, .about-badge,
+    #practice::before, #practice::after, #reviews::after { animation: none !important; }
+    .marquee { animation: none; flex-wrap: wrap; width: auto; }
+    .btn-gold::after, .gavel-btn::before, .scales-decor, .nav-call svg,
+    .vt-dot, .vt-stamp, .vt-case, .big-stamp, .stamp-tag, .mini-stamp,
+    .gavel-btn svg, .hero-inner { animation: none !important; }
+    .vt-stamp { opacity: 1; }
+    .big-stamp { opacity: 1; transform: rotate(-8deg) scale(1); }
+    .stamp-tag { opacity: 1; }
+    .review-card.in .mini-stamp { opacity: .92; transform: rotate(8deg) scale(1); }
+    .hero-card { transition: none; }
+    .btn:hover, .pa-card:hover, .why-card:hover, .review-card:hover, .tool-card:hover, .team-card:hover, .cred-pill:hover { transform: none; }
+  }
+
+  /* ================= RESPONSIVE ================= */
+  @media (max-width: 1020px) {
+    .hero-inner { grid-template-columns: 1fr; grid-template-areas: "head" "visual" "rest"; padding-top: 60px; gap: 30px; }
+    .hero h1 { margin-bottom: 0; }
+    .hero-card img { height: 440px; }
+    .fc-award { left: 8px; }
+    .fc-stars { right: 8px; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+    .pa-grid, .why-grid, .review-cols, .tools-grid { grid-template-columns: repeat(2, 1fr); }
+    .about-grid { grid-template-columns: 1fr; gap: 48px; }
+    .about-visual > img { height: 480px; }
+    .about-badge { right: 12px; }
+    .team-cards { grid-template-columns: 1fr; }
+    .contact-panel { padding: 52px 36px; }
+    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 620px) {
+    .section { padding: 64px 0; }
+    .pa-grid, .why-grid, .review-cols, .tools-grid { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+    .hero-inner { padding: 44px 20px 64px; gap: 22px; }
+    .hero h1 { font-size: 33px; margin-bottom: 0; }
+    .hero-sub { font-size: 16px; }
+    .chip { display: none; }
+    .hero-cta .btn { width: 100%; }
+    .hero-card { transform: none; }
+    .hero-card img { height: 400px; }
+    .float-card { padding: 10px 14px; }
+    .float-card .ic { width: 34px; height: 34px; }
+    .fc-award { left: 10px; top: 12px; }
+    .fc-stars { right: 10px; bottom: 14px; }
+    .gavel-btn { left: 10px; bottom: 10px; width: 54px; height: 54px; }
+    .verdict-ticker { width: 100%; }
+    .nav-inner { gap: 10px; padding: 10px 14px; }
+    .nav-logo img { height: 40px; }
+    .nav-pay { padding: 9px 14px; font-size: 13px; }
+    .pay-full { display: none; }
+    .pay-short { display: inline; }
+    .nav .btn { font-size: 13px; padding: 10px 14px; }
+    .creds { grid-template-columns: 1fr; }
+    .contact-panel { padding: 44px 22px; border-radius: 22px; }
+    .about-badge { right: 8px; max-width: 230px; padding: 12px 14px; }
+    .about-visual > img { height: 420px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#top" aria-label="Law Office of Miles A. Harris, Esq. — home">
+      <img src="cropped-logo.webp" alt="Miles A. Harris, Esq. — Trusted, Respected, Proven">
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#practice">Practice Areas</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#tools">For Clients</a></li>
+      </ul>
+    </nav>
+    <a class="nav-pay" href="https://app.clio.com/link/v2/2/2/3a8acaf23f61d1c91ff61d37a92a8436?hmac=1ced4458d2f79966f563910d0624ee56f43b1de3e92c86f7c24c7ca19cae73cc" target="_blank" rel="noopener noreferrer"><span class="pay-full">Make a payment</span><span class="pay-short">Pay</span></a>
+    <a class="btn btn-grad nav-call" href="tel:+19804122701">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="call-label">(980) 412-2701</span>
+    </a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy-head">
+      <span class="chip">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L21 9.27l-5 4.61L17.18 21 12 17.27 6.82 21 8 13.88l-5-4.61 6.1-1.01L12 2z"/></svg>
+        Fresno Bee "Best of Central California" — 2023 &amp; 2024 Winner
+      </span>
+      <h1>When everything is on the line, hire the lawyer who <span class="hl">doesn't back down.</span></h1>
+    </div>
+    <div class="hero-copy-rest">
+      <p class="hero-sub">
+        Miles A. Harris defends people across Fresno and the Central Valley —
+        taking the tough criminal cases other lawyers won't touch, and the
+        family law fights that matter most.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="tel:+19804122701">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Free consultation — call now
+        </a>
+        <a class="btn btn-light" href="#practice">Explore practice areas</a>
+      </div>
+      <div class="trust-row">
+        <span class="trust-stars" aria-hidden="true">★★★★★</span>
+        <p><strong>Five-star rated</strong> by clients on Google &amp; beyond · Available day or night</p>
+      </div>
+      <div class="verdict-ticker" aria-hidden="true">
+        <span class="vt-dot"></span>
+        <span class="vt-label">From client reviews</span>
+        <span class="vt-line">
+          <span class="vt-case" id="vtCase">Felony case</span>
+          <span class="vt-stamp slam" id="vtStamp">Dismissed</span>
+        </span>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-card">
+        <img src="481062142_569937446060801_529467154989055223_n.jpg"
+             alt="Miles A. Harris on a rooftop in downtown Fresno, the Security Bank Building behind him"
+             fetchpriority="high">
+      </div>
+      <div class="float-card fc-award">
+        <span class="ic">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L21 9.27l-5 4.61L17.18 21 12 17.27 6.82 21 8 13.88l-5-4.61 6.1-1.01L12 2z"/></svg>
+        </span>
+        <div>
+          <h5>Best Defense Law</h5>
+          <small>Fresno Bee · People's Choice 2024</small>
+        </div>
+      </div>
+      <div class="float-card fc-stars">
+        <span class="ic">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </span>
+        <div>
+          <span class="s" aria-hidden="true">★★★★★</span>
+          <small>"He fights for you, he wins for you."</small>
+        </div>
+      </div>
+      <div class="fx-wrap" id="fxWrap">
+        <div class="stamp-lockup" id="stampLockup">
+          <span class="big-stamp" id="bigStamp">Case Dismissed</span>
+          <span class="stamp-tag" id="stampTag">Two words that change everything.</span>
+        </div>
+      </div>
+      <button class="gavel-btn" id="gavelBtn" type="button" aria-label="Bang the gavel" title="Bang the gavel">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 13-7.5 7.5c-.83.83-2.17.83-3 0a2.12 2.12 0 0 1 0-3L11 10"/><path d="m16 16 6-6"/><path d="m8 8 6-6"/><path d="m9 7 8 8"/><path d="m21 11-8-8"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AWARD MARQUEE ================= -->
+<div class="awards-band" role="complementary" aria-label="Awards and recognitions">
+  <div class="marquee" id="marquee">
+    <div class="marquee-set">
+      <div class="award-item"><img src="assets/2023BCC_GoldWin.png" alt=""><span class="t">Best of Central California<small>2023 Gold — Defense · Family Law · Law Firm</small></span></div>
+      <div class="award-item"><span class="t">🏆 Best Defense Law 2024<small>Fresno Bee · The People's Choice</small></span></div>
+      <div class="award-item"><span class="t">Litigator of the Year 2019<small>American Institute of Trial Lawyers</small></span></div>
+      <div class="award-item"><img src="assets/Badge4.png" alt=""><span class="t">Lawyers of Distinction<small>2018 · 2019 · 2020</small></span></div>
+      <div class="award-item"><span class="t">10 Best — Client Satisfaction<small>American Institute of Criminal Law Attorneys, 2017–2020</small></span></div>
+      <div class="award-item"><span class="t">"40 Under 40" Class of 2013<small>State of California Senate Recognition</small></span></div>
+    </div>
+    <div class="marquee-set" aria-hidden="true">
+      <div class="award-item"><img src="assets/2023BCC_GoldWin.png" alt=""><span class="t">Best of Central California<small>2023 Gold — Defense · Family Law · Law Firm</small></span></div>
+      <div class="award-item"><span class="t">🏆 Best Defense Law 2024<small>Fresno Bee · The People's Choice</small></span></div>
+      <div class="award-item"><span class="t">Litigator of the Year 2019<small>American Institute of Trial Lawyers</small></span></div>
+      <div class="award-item"><img src="assets/Badge4.png" alt=""><span class="t">Lawyers of Distinction<small>2018 · 2019 · 2020</small></span></div>
+      <div class="award-item"><span class="t">10 Best — Client Satisfaction<small>American Institute of Criminal Law Attorneys, 2017–2020</small></span></div>
+      <div class="award-item"><span class="t">"40 Under 40" Class of 2013<small>State of California Senate Recognition</small></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= STATS ================= -->
+<section class="stats" aria-label="Firm facts">
+  <div class="stats-grid">
+    <div class="stat reveal"><div class="num" data-count="20" data-suffix="+">0</div><div class="lbl">Years practicing law</div></div>
+    <div class="stat reveal"><div class="num gold" data-count="3">0</div><div class="lbl">Gold wins in 2023 alone</div></div>
+    <div class="stat reveal"><div class="num" data-count="5">0</div><div class="lbl">Central Valley counties served</div></div>
+    <div class="stat reveal"><div class="num gold" data-static="★ 5.0">★ 5.0</div><div class="lbl">Client rating on Google</div></div>
+  </div>
+</section>
+
+<!-- ================= PRACTICE AREAS ================= -->
+<section class="section" id="practice">
+  <div class="wrap">
+    <span class="kicker reveal">Practice areas</span>
+    <h2 class="reveal">The tough cases others don't want.</h2>
+    <p class="lede reveal">
+      From misdemeanors to serious felonies — and the custody battles that
+      criminal charges set off — Mr. Harris handles your case personally and
+      tells you the truth about where it stands.
+    </p>
+    <div class="pa-tabs reveal" role="tablist" aria-label="Practice area groups">
+      <button class="pa-tab active" role="tab" aria-selected="true" aria-controls="panel-crim" id="tab-crim">Criminal Defense</button>
+      <button class="pa-tab" role="tab" aria-selected="false" aria-controls="panel-fam" id="tab-fam">Family Law</button>
+    </div>
+
+    <div class="pa-panel active" id="panel-crim" role="tabpanel" aria-labelledby="tab-crim">
+      <div class="pa-grid">
+        <div class="pa-card reveal">
+          <span class="pa-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+          <h3>Serious &amp; violent felonies</h3>
+          <p>The firm's signature work. California's sentence enhancements can turn a few years into a life term — Mr. Harris is the Central Valley's go-to lawyer for fighting them back.</p>
+        </div>
+        <div class="pa-card reveal">
+          <span class="pa-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <h3>Gang crimes</h3>
+          <p>Gang enhancements stack mandatory time on top of the underlying charge — and sweep in the innocent by association. This defense fights the label itself.</p>
+        </div>
+        <div class="pa-card reveal">
+          <span class="pa-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
+          <h3>Domestic violence</h3>
+          <p>Charged fast, and on one side of the story. Protective orders can cost you your home, your firearms, and your job — get your side told first. Free consultation.</p>
+        </div>
+        <div class="pa-card reveal">
+          <span class="pa-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+          <h3>Drug crimes</h3>
+          <p>From possession to manufacturing and trafficking allegations. Prosecutors throw the book at drug cases — the right defense makes them prove every page.</p>
+        </div>
+        <div class="pa-card reveal">
+          <span class="pa-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+          <h3>Theft offenses</h3>
+          <p>Shoplifting, larceny, auto theft, robbery. Don't take the first plea deal you're offered — claim of right, entrapment, and duress are defenses that win.</p>
+        </div>
+        <div class="pa-card reveal">
+          <span class="pa-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
+          <h3>Juvenile offenses</h3>
+          <p>California can try juveniles as adults as young as 14. The right defense keeps a young person's case in juvenile court — and gets the record sealed at 18.</p>
+        </div>
+        <div class="pa-card reveal">
+          <span class="pa-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg></span>
+          <h3>Property crimes</h3>
+          <p>Trespassing, vandalism, burglary, arson. "No violence" doesn't mean no consequences — but mistake, necessity, and coercion are real defenses.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pa-panel" id="panel-fam" role="tabpanel" aria-labelledby="tab-fam">
+      <div class="pa-grid">
+        <div class="pa-card fam reveal in">
+          <span class="pa-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+          <h3>Child custody</h3>
+          <p>An accusation — even without a conviction — can be weaponized against your custody rights. Don't let your past dictate your future with your kids.</p>
+        </div>
+        <div class="pa-card fam reveal in">
+          <span class="pa-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+          <h3>Emergency child custody</h3>
+          <p>When a child is in danger — kidnapping risk, abuse, addiction, incarceration — the court can act now instead of months from now. We move immediately.</p>
+        </div>
+        <div class="pa-card fam reveal in">
+          <span class="pa-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+          <h3>Child support</h3>
+          <p>Every child has the right to support from both parents. Whether you're pursuing, enforcing, or modifying an order — the numbers should be fair.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY ================= -->
+<section class="section why">
+  <svg class="scales-decor" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <line x1="60" y1="14" x2="60" y2="100"/>
+    <path d="M42 104h36"/>
+    <circle cx="60" cy="12" r="4"/>
+    <line x1="22" y1="26" x2="98" y2="26"/>
+    <line x1="22" y1="26" x2="10" y2="50"/><line x1="22" y1="26" x2="34" y2="50"/>
+    <path d="M6 50a16 16 0 0 0 32 0"/>
+    <line x1="98" y1="26" x2="86" y2="50"/><line x1="98" y1="26" x2="110" y2="50"/>
+    <path d="M82 50a16 16 0 0 0 32 0"/>
+  </svg>
+  <div class="wrap">
+    <span class="kicker reveal">Why Miles Harris</span>
+    <h2 class="reveal">Trusted. Respected. Proven.</h2>
+    <p class="lede reveal">It's on the logo because clients say it back — in a hundred five-star reviews.</p>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+        <h3>Straight talk, always</h3>
+        <p>No sugar-coating. You get the unvarnished truth about your case — what's at stake, how the prosecution will move, and what your real options are.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></span>
+        <h3>He knows the other side</h3>
+        <p>Mr. Harris started in a District Attorney's office. He knows how prosecutors build cases, how judges rule — and how to anticipate their next move.</p>
+      </div>
+      <div class="why-card reveal">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+        <h3>Available day or night</h3>
+        <p>Arrests don't keep business hours. Mr. Harris makes himself available at all hours when a case demands it — and clients say he answers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <img src="miles%20shot.webp" alt="Miles A. Harris, jacket over his shoulder, in downtown Fresno">
+        <div class="about-badge">
+          <img src="assets/2023BCC_GoldWin.png" alt="">
+          <p>Best of Central California<br><small>Gold Winner — voted by the community</small></p>
+        </div>
+      </div>
+      <div class="about-copy">
+        <span class="kicker reveal">Meet your attorney</span>
+        <h2 class="reveal">Miles A. Harris, Esq.</h2>
+        <p class="reveal">
+          <strong>A fierce advocate for the underdog.</strong> Serving clients in
+          Fresno, Merced, Madera, and throughout California's Central Valley,
+          Mr. Harris has built a reputation for his no-nonsense approach — and
+          his willingness to ruffle feathers in the courtroom when necessary.
+        </p>
+        <p class="reveal">
+          He started where the prosecutions start: inside the San Joaquin County
+          District Attorney's Office after becoming licensed in 2005. Since
+          opening his own firm in 2011, he has become the Central Valley's
+          go-to lawyer for serious felony charges — gang cases, violent crimes,
+          drug charges, and weapons charges — with a track record of outcomes
+          few would expect.
+        </p>
+        <p class="reveal">
+          A single father of four, he also funds a free Father Skills Training
+          resource through the National Fatherhood Alliance — a commitment to
+          families that began in 2001 as a Court Appointed Special Advocate for
+          children in the juvenile court system.
+        </p>
+        <div class="creds">
+          <div class="cred-pill reveal"><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><div>J.D., Loyola Law School<small>Los Angeles, CA</small></div></div>
+          <div class="cred-pill reveal"><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><div>B.S. Business Management<small>Brigham Young University</small></div></div>
+          <div class="cred-pill reveal"><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.9 6.26L21 9.27l-5 4.61L17.18 21 12 17.27 6.82 21 8 13.88l-5-4.61 6.1-1.01L12 2z"/></svg></span><div>Litigator of the Year, 2019<small>Am. Institute of Trial Lawyers</small></div></div>
+          <div class="cred-pill reveal"><span class="dot"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.9 6.26L21 9.27l-5 4.61L17.18 21 12 17.27 6.82 21 8 13.88l-5-4.61 6.1-1.01L12 2z"/></svg></span><div>"40 Under 40" Class of 2013<small>CA Senate Recognition</small></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section class="section team" id="team">
+  <div class="wrap">
+    <span class="kicker reveal" style="color:#9ED2EE;">The team</span>
+    <h2 class="reveal">A team that shows up ready.</h2>
+    <p class="lede reveal">
+      Clients don't just praise the lawyer — they praise the people around him.
+      When you call, someone answers. When you have a hearing, the whole team
+      is behind you.
+    </p>
+    <figure class="team-hero reveal">
+      <img src="721152526_10242084198951865_1132987260799968017_n.jpg"
+           alt="Miles A. Harris and his team standing together in a Fresno County courtroom"
+           loading="lazy">
+    </figure>
+    <div class="team-cards">
+      <div class="team-card reveal">
+        <img src="assets/005.jpg" alt="Portrait of Miles A. Harris" loading="lazy">
+        <div>
+          <h4>Miles A. Harris</h4>
+          <span class="role">Attorney &amp; Founder</span>
+          <p>Former D.A.'s office, now the defense's corner. Licensed since 2005; leading his own firm since 2011.</p>
+        </div>
+      </div>
+      <div class="team-card reveal">
+        <img src="assets/NewRaul.png" alt="Portrait of Raul, of the Law Office of Miles A. Harris" loading="lazy">
+        <div>
+          <h4>Raul</h4>
+          <span class="role">Firm team</span>
+          <p>Part of the team clients call "solid and winning" — supporting every case from intake to resolution.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="section" id="reviews">
+  <div class="wrap">
+    <div class="reviews-head">
+      <div>
+        <span class="kicker reveal">Client reviews</span>
+        <h2 class="reveal" style="margin-bottom:0;">"Trust in Miles Harris.<br>He got you."</h2>
+      </div>
+      <div class="g-badge reveal">
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.27c0-.85-.08-1.66-.22-2.45H12v4.64h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.86c2.26-2.09 3.58-5.16 3.58-8.81z"/><path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.94-2.91l-3.86-3c-1.07.72-2.44 1.15-4.08 1.15-3.13 0-5.79-2.12-6.74-4.96H1.28v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.26 14.28a7.19 7.19 0 0 1 0-4.56v-3.1H1.28a12 12 0 0 0 0 10.76l3.98-3.1z"/><path fill="#EA4335" d="M12 4.76c1.76 0 3.35.61 4.6 1.8l3.43-3.43A11.98 11.98 0 0 0 12 0 12 12 0 0 0 1.28 6.62l3.98 3.1C6.21 6.88 8.87 4.76 12 4.76z"/></svg>
+        <div>
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p>Five-star reviews on Google <small>and the firm's recommendation pages</small></p>
+        </div>
+      </div>
+    </div>
+    <div class="review-cols">
+      <div class="review-card reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <span class="mini-stamp" aria-hidden="true">Dropped</span>
+        <blockquote>Miles Harris did an outstanding job handling my felony case and got it dropped.</blockquote>
+        <div class="review-foot"><span class="avatar">D</span><span class="who">Derick W.<small>Google review</small></span></div>
+      </div>
+      <div class="review-card reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>I can't thank him enough! No longer worried or stressed about my felony charges — he made it possible.</blockquote>
+        <div class="review-foot"><span class="avatar g2">S</span><span class="who">Santos<small>Google review</small></span></div>
+      </div>
+      <div class="review-card reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>I cannot recommend Mr. Miles Harris enough. He is, without a doubt, the absolute best attorney I have ever worked with.</blockquote>
+        <div class="review-foot"><span class="avatar g3">A</span><span class="who">Ali<small>Google review</small></span></div>
+      </div>
+      <div class="review-card reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>I can't thank Mr. Harris enough for the incredible job he did representing my grandson in his gun charge case.</blockquote>
+        <div class="review-foot"><span class="avatar g2">M</span><span class="who">Marie M.<small>Google review</small></span></div>
+      </div>
+      <div class="review-card reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <span class="mini-stamp" aria-hidden="true">No Prison</span>
+        <blockquote>My son was facing prison time and Mr. Miles was able to get him probation. He is worth every penny!</blockquote>
+        <div class="review-foot"><span class="avatar g3">T</span><span class="who">Taz<small>Client recommendation</small></span></div>
+      </div>
+      <div class="review-card reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <span class="mini-stamp" aria-hidden="true">Dismissed</span>
+        <blockquote>I came to Mr. Harris with a convoluted and messy case and it was clear it did not phase him. Case dismissed.</blockquote>
+        <div class="review-foot"><span class="avatar">M</span><span class="who">Maninder G.<small>Client recommendation</small></span></div>
+      </div>
+      <div class="review-card reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>He treated me like family and made sure he heard all my concerns. He never gave up on me and believed in me.</blockquote>
+        <div class="review-foot"><span class="avatar g2">L</span><span class="who">Lemo C.<small>Client recommendation</small></span></div>
+      </div>
+      <div class="review-card reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>I've seen him at his best in the courtroom. He gets right to the point — he fights for you, he wins for you.</blockquote>
+        <div class="review-foot"><span class="avatar g3">S</span><span class="who">Stephanie S.<small>Client recommendation</small></span></div>
+      </div>
+      <div class="review-card reveal">
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>Through a major family crisis, Mr. Harris went above and beyond to reunite our family. If I could give 100 stars I would.</blockquote>
+        <div class="review-foot"><span class="avatar">B</span><span class="who">Bre M.<small>Client recommendation</small></span></div>
+      </div>
+    </div>
+    <p class="reviews-more reveal">
+      Read more on the firm's <a href="https://www.defendmefresno.com/recommendations" target="_blank" rel="noopener noreferrer">recommendations page</a> and on Google.
+    </p>
+  </div>
+</section>
+
+<!-- ================= CLIENT TOOLS ================= -->
+<section class="section tools-band" id="tools">
+  <div class="wrap">
+    <span class="kicker reveal">For clients</span>
+    <h2 class="reveal">Start your case — or take care of it.</h2>
+    <p class="lede reveal">Everything runs through the firm's secure Clio system, the practice platform trusted by law firms nationwide.</p>
+    <div class="tools-grid">
+      <div class="tool-card reveal">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+        <h3>Criminal defense intake</h3>
+        <p>Facing charges? Fill out the secure intake form before your consultation so Mr. Harris can hit the ground running on your case.</p>
+        <a class="btn btn-ghost" href="https://defendmefresno.cliogrow.com/intake/7f7b2f9da859f1523ab996e4193ca190" target="_blank" rel="noopener noreferrer">Open criminal intake →</a>
+      </div>
+      <div class="tool-card reveal">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+        <h3>Family law intake</h3>
+        <p>Custody, emergency custody, or support matter? The family law intake form gets your details to the firm quickly and securely.</p>
+        <a class="btn btn-ghost" href="https://defendmefresno.cliogrow.com/intake/6d2b5fb97c62ff436ecdd0abd9ce6d64" target="_blank" rel="noopener noreferrer">Open family intake →</a>
+      </div>
+      <div class="tool-card pay reveal">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></span>
+        <h3>Make a payment</h3>
+        <p>Pay your invoice or retainer online, securely, any time. Visa, Mastercard, Discover, and American Express accepted.</p>
+        <a class="btn btn-gold" href="https://app.clio.com/link/v2/2/2/3a8acaf23f61d1c91ff61d37a92a8436?hmac=1ced4458d2f79966f563910d0624ee56f43b1de3e92c86f7c24c7ca19cae73cc" target="_blank" rel="noopener noreferrer">Pay securely →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-panel reveal">
+      <div class="contact-grid">
+        <div>
+          <span class="kicker" style="color:#F0DCAE;">Free consultation</span>
+          <h2>The call is free.<br>Waiting isn't.</h2>
+          <p class="lede">
+            Evidence goes stale, deadlines pass, and the State keeps working.
+            Tell Mr. Harris what happened — he'll tell you where you stand and
+            what he'd do about it.
+          </p>
+          <a class="contact-phone" href="tel:+19804122701">(980) 412-2701</a>
+          <p class="contact-avail">Available at all hours, day or night</p>
+          <div class="contact-ctas">
+            <a class="btn btn-gold" href="tel:+19804122701">Call now</a>
+            <a class="btn btn-light" href="https://defendmefresno.cliogrow.com/intake/7f7b2f9da859f1523ab996e4193ca190" target="_blank" rel="noopener noreferrer">Start an intake form</a>
+          </div>
+        </div>
+        <dl class="contact-info">
+          <dt>Office</dt>
+          <dd>2115 Kern St, Suite 101M<br>Fresno, CA 93721</dd>
+          <dt>Directions</dt>
+          <dd><a href="https://www.google.com/maps/search/?api=1&amp;query=2115+Kern+St+Suite+101M+Fresno+CA+93721" target="_blank" rel="noopener noreferrer">Open in Google Maps →</a></dd>
+          <dt>Serving</dt>
+          <dd>Fresno, Tulare, Merced, Madera &amp; Kings counties — and throughout California.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 Law Office of Miles A. Harris, Esq. · Attorney advertising. This
+    site is for general information and is not legal advice. Contacting the firm
+    does not create an attorney–client relationship. Testimonials do not
+    constitute a guarantee; every case is different, and prior results do not
+    guarantee a similar outcome.</p>
+    <p class="tag">Trusted · Respected · Proven</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // Nav shadow on scroll
+    var nav = document.getElementById("nav");
+    window.addEventListener("scroll", function () {
+      nav.classList.toggle("scrolled", window.scrollY > 8);
+    }, { passive: true });
+
+    // Practice-area tabs
+    var tabs = document.querySelectorAll(".pa-tab");
+    var panels = document.querySelectorAll(".pa-panel");
+    tabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        tabs.forEach(function (t) { t.classList.remove("active"); t.setAttribute("aria-selected", "false"); });
+        panels.forEach(function (p) { p.classList.remove("active"); });
+        tab.classList.add("active");
+        tab.setAttribute("aria-selected", "true");
+        document.getElementById(tab.getAttribute("aria-controls")).classList.add("active");
+      });
+    });
+
+    // Count-up stats
+    function countUp(el) {
+      var target = parseInt(el.dataset.count, 10);
+      var suffix = el.dataset.suffix || "";
+      var dur = 1400, start = null;
+      function step(ts) {
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(eased * target) + suffix;
+        if (p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    }
+
+    // Gavel slam — "CASE DISMISSED"
+    var gavelBtn = document.getElementById("gavelBtn");
+    var bigStamp = document.getElementById("bigStamp");
+    var stampLockup = document.getElementById("stampLockup");
+    var stampTag = document.getElementById("stampTag");
+    var heroInner = document.querySelector(".hero-inner");
+    function bang() {
+      if (reduced) return;
+      gavelBtn.classList.remove("swing"); void gavelBtn.offsetWidth;
+      gavelBtn.classList.add("swing");
+      setTimeout(function () {
+        bigStamp.classList.remove("slam"); void bigStamp.offsetWidth;
+        bigStamp.classList.add("slam");
+        stampTag.classList.add("show");
+        heroInner.classList.remove("shake"); void heroInner.offsetWidth;
+        heroInner.classList.add("shake");
+        var wave = document.createElement("span");
+        wave.className = "shockwave";
+        stampLockup.appendChild(wave);
+        setTimeout(function () { wave.remove(); }, 700);
+        for (var i = 0; i < 18; i++) {
+          var s = document.createElement("span");
+          s.className = "spark";
+          var a = Math.random() * Math.PI * 2;
+          var d = 90 + Math.random() * 140;
+          s.style.setProperty("--dx", Math.cos(a) * d + "px");
+          s.style.setProperty("--dy", Math.sin(a) * d + "px");
+          if (i % 3 === 0) s.style.background = "#FF6A5A";
+          stampLockup.appendChild(s);
+          (function (el) { setTimeout(function () { el.remove(); }, 900); })(s);
+        }
+      }, 160);
+    }
+    if (gavelBtn) {
+      gavelBtn.addEventListener("click", bang);
+      if (!reduced) setTimeout(bang, 1400);
+    }
+
+    // Verdict ticker
+    var vtCase = document.getElementById("vtCase");
+    var vtStamp = document.getElementById("vtStamp");
+    var outcomes = [
+      ["Felony case", "Dismissed"],
+      ["Gun charge", "Resolved"],
+      ["Facing prison", "Probation"],
+      ["Messy case", "Dismissed"],
+      ["Family crisis", "Reunited"]
+    ];
+    if (vtCase && !reduced) {
+      var vi = 0;
+      setInterval(function () {
+        vi = (vi + 1) % outcomes.length;
+        vtCase.textContent = outcomes[vi][0];
+        vtCase.classList.remove("swap"); void vtCase.offsetWidth;
+        vtCase.classList.add("swap");
+        vtStamp.textContent = outcomes[vi][1];
+        vtStamp.classList.remove("slam"); void vtStamp.offsetWidth;
+        vtStamp.classList.add("slam");
+      }, 3400);
+    }
+
+    // Hero card 3D tilt
+    var heroVisual = document.querySelector(".hero-visual");
+    var heroCard = document.querySelector(".hero-card");
+    if (heroVisual && !reduced && window.matchMedia("(pointer: fine)").matches) {
+      heroVisual.addEventListener("mousemove", function (e) {
+        var r = heroVisual.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - .5;
+        var y = (e.clientY - r.top) / r.height - .5;
+        heroCard.style.transform = "rotate(1.2deg) perspective(900px) rotateY(" + (x * 7).toFixed(2) + "deg) rotateX(" + (-y * 7).toFixed(2) + "deg)";
+      });
+      heroVisual.addEventListener("mouseleave", function () {
+        heroCard.style.transform = "";
+      });
+    }
+
+    // Scroll reveals
+    var items = document.querySelectorAll(".reveal");
+    if (reduced || !("IntersectionObserver" in window)) {
+      items.forEach(function (el) { el.classList.add("in"); });
+      document.querySelectorAll("[data-count]").forEach(function (el) {
+        el.textContent = el.dataset.count + (el.dataset.suffix || "");
+      });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          var counter = entry.target.querySelector("[data-count]");
+          if (counter && !counter.dataset.done) {
+            counter.dataset.done = "1";
+            countUp(counter);
+          }
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    items.forEach(function (el, i) {
+      el.style.transitionDelay = Math.min(i % 6 * 70, 350) + "ms";
+      io.observe(el);
+    });
+  })();
+</script>
+
+</body>
+</html>
